@@ -1,0 +1,12 @@
+services:
+  saac-assessment:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+      ADMIN_USER: saacadmin
+      ADMIN_PASSWORD: CHANGE_THIS_BEFORE_PUBLIC_USE
+      ADMIN_TOKEN: CHANGE_THIS_TO_A_LONG_RANDOM_SECRET
+    volumes:
+      - ./data:/app/data
